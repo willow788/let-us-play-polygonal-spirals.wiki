@@ -2,7 +2,7 @@
 
 # 🤝 Contributing Guide 🤝
 
-### *let's create more spirals together! *
+### *let's create more spirals together!*
 
 ![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome!-brightgreen?style=for-the-badge)
 
